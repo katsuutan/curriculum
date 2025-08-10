@@ -34,6 +34,8 @@ As a consultant for a web consultancy, you would give up some of your freelancin
 
 Finally, large, older companies still need web developers. These companies offer a good work-life balance, pay, and benefits but often move slower than a company that is highly focused on tech.
 
+Funny Changes added for the dummy branch. Good luck gamer.
+
 ### Tools of the trade
 
 These are some of the basic tools you will use regularly. You may not know what they are now, but you most certainly will going forward.
